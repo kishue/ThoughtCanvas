@@ -2,6 +2,10 @@
 
 A smooth, easy-to-understand native Android drawing app built with **Kotlin**, **Jetpack Compose**, **Material 3**, and a double-buffered custom `DrawingCanvasView`. Designed for capturing thoughts, sketches, doodles, and diagrams effortlessly.
 
+## Download APK
+
+- **Direct download (Android 7.0+):** [ThoughtCanvas-v1.0.0.apk](https://github.com/kishue/ThoughtCanvas/raw/main/releases/ThoughtCanvas-v1.0.0.apk) (16 MB debug build)
+
 ## Features
 
 - **Smooth Drawing Engine**
