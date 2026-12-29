@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Flowing expressive thought ribbon -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,72 C34,54 48,79 58,64 C66,52 72,56 80,68"
+        android:strokeColor="#93C5FD"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="6" />
+    <!-- Subtle sparkle star -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M34,34 L36,40 L42,42 L36,44 L34,50 L32,44 L26,42 L32,40 Z" />
+    <!-- Clean stylized stylus / brush -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67.5,26.5 L75.5,34.5 L49.5,60.5 L40.5,62.5 L42.5,53.5 Z" />
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M69.5,24.5 C71.7,22.3 75.3,22.3 77.5,24.5 C79.7,26.7 79.7,30.3 77.5,32.5 L75.5,34.5 L67.5,26.5 Z" />
+    <!-- Nib tip accent -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M40.5,62.5 L45.5,61.4 L41.6,57.5 Z" />
+</vector>
